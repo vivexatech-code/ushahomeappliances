@@ -1,0 +1,103 @@
+export const IMAGES = {
+  hero: [
+    {
+      url: "/images/services/chimney-1.png",
+      title: "Modern Kitchen Chimney Installation & Servicing",
+      subtitle: "High-suction recovery, centrifugal blower motor repairs, baffle filter degreasing, and touch panel diagnostics in Bhondsi.",
+      badge: "Suction & Blower Specialists",
+      alt: "Modern kitchen chimney with stainless steel exhaust hood over kitchen counter",
+      category: "Chimney Installation & Service",
+    },
+    {
+      url: "/images/services/chimney-2.png",
+      title: "Professional Chimney Cleaning & Degreasing",
+      subtitle: "Deep chemical filter immersion, duct cleaning, oil collector maintenance, and auto-clean heating element restoration.",
+      badge: "Deep Degreasing Service",
+      alt: "Professional kitchen exhaust ventilation hood and grease filter maintenance",
+      category: "Chimney Deep Cleaning",
+    },
+    {
+      url: "/images/services/stove-1.webp",
+      title: "Gas Stove & Hob Burner Repair",
+      subtitle: "Safety-first burner calibration, brass jet unblocking, leak detection, and smooth valve spindle restoration.",
+      badge: "Gas Safety & Burner Calibration",
+      alt: "Clean blue flame burning brightly on calibrated gas stove burner",
+      category: "Gas Stove Repair",
+    },
+    {
+      url: "/images/services/hob-1.jpg",
+      title: "Built-in Hob Auto-Ignition & Maintenance",
+      subtitle: "Pulse spark unit replacements, microswitch harness servicing, and flame-failure thermocouple diagnostics.",
+      badge: "Built-in Hob Diagnostics",
+      alt: "Built-in glass top gas hob integrated into polished kitchen countertop",
+      category: "Gas Hob Servicing",
+    },
+    {
+      url: "/images/services/mixer-1.png",
+      title: "Mixer Grinder Motor & Jar Servicing",
+      subtitle: "High-torque universal motor repairs, drive coupler renewals, jar bronze bushing replacements, and blade alignment.",
+      badge: "Motor & Coupler Overhauls",
+      alt: "Kitchen mixer grinder and heavy duty stainless steel blending jars",
+      category: "Mixer Grinder Service",
+    },
+  ],
+  services: {
+    chimney: {
+      card: "/images/services/chimney-1.png",
+      hero: "/images/services/chimney-1.png",
+      detail: "/images/services/chimney-2.png",
+      alt: "Kitchen chimney exhaust hood maintenance",
+    },
+    stove: {
+      card: "/images/services/stove-1.webp",
+      hero: "/images/services/stove-1.webp",
+      detail: "/images/services/stove-2.jpg",
+      alt: "Gas stove burner flame repair and servicing",
+    },
+    hob: {
+      card: "/images/services/hob-1.jpg",
+      hero: "/images/services/hob-1.jpg",
+      detail: "/images/services/hob-2.webp",
+      alt: "Built-in glass gas hob auto-ignition repair",
+    },
+    mixer: {
+      card: "/images/services/mixer-1.png",
+      hero: "/images/services/mixer-1.png",
+      detail: "/images/services/mixer-2.webp",
+      alt: "Mixer grinder motor and jar coupler repair",
+    },
+  },
+  sections: {
+    whyChooseUs: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80",
+    technicianAtWork: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=80",
+    kitchenSafety: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
+    aboutHero: "/images/services/chimney-1.png",
+    ctaBanner: "/images/services/chimney-1.png",
+  },
+  problems: [
+    {
+      title: "Chimney Low Suction & Grease",
+      desc: "Oil clogs in baffle filters and sticky motor blowers causing smoke backdraft.",
+      image: "/images/services/chimney-2.png",
+      link: "/chimney-repair-service",
+    },
+    {
+      title: "Yellow Soot & Low Gas Flame",
+      desc: "Choked burner ports and improper air mixing creating black soot on utensils.",
+      image: "/images/services/stove-2.jpg",
+      link: "/stove-repair-service",
+    },
+    {
+      title: "Hob Ignition Failing or Constant Clicking",
+      desc: "Short-circuited microswitches or dead pulse generators from cooking spillages.",
+      image: "/images/services/hob-2.webp",
+      link: "/hob-repair-service",
+    },
+    {
+      title: "Mixer Motor Tripping & Leaking Jars",
+      desc: "Worn bronze bushings dripping liquid onto drive couplers and motor windings.",
+      image: "/images/services/mixer-2.webp",
+      link: "/mixer-grinder-repair-service",
+    },
+  ],
+};

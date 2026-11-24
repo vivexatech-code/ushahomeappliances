@@ -1,0 +1,82 @@
+export const BUSINESS_INFO = {
+  name: "Usha Home Appliances",
+  legalName: "Usha Home Appliances",
+  tagline: "Professional Kitchen & Home Appliance Repair Services",
+  phone: "8859950974",
+  phoneFormatted: "+91 88599 50974",
+  telLink: "tel:8859950974",
+  whatsappNumber: "918859950974",
+  whatsappLink: "https://wa.me/918859950974",
+  address: {
+    label: "Only One Company",
+    building: "46, Mayur Kunj",
+    landmark: "Near CD School",
+    road: "Maruti Kunj Road",
+    area: "Bhondsi",
+    city: "Gurugram (Gurgaon)",
+    district: "Gurugram",
+    state: "Haryana",
+    pincode: "122102",
+    country: "India",
+    fullAddress: "Only One Company. 46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102, India.",
+  },
+  hours: {
+    general: "Monday to Saturday: 9:00 AM – 8:00 PM",
+    sunday: "Sunday: 10:00 AM – 6:00 PM (Direct Call & WhatsApp Enquiries)",
+    note: "Service visits and technician schedule confirmed upon inquiry.",
+  },
+  domain: "https://ushahomeappliances.com",
+  serviceAreas: [
+    { name: "Bhondsi", path: "/home-appliance-repair-in-bhondsi" },
+    { name: "Maruti Kunj", path: "/home-appliance-repair-in-maruti-kunj" },
+    { name: "Sohna", path: "/home-appliance-repair-in-sohna" },
+    { name: "Gurgaon", path: "/home-appliance-repair-in-gurgaon" },
+  ],
+  services: [
+    {
+      title: "Chimney Repair & Service",
+      slug: "chimney-repair-service",
+      shortDescription: "Complete kitchen chimney servicing, deep cleaning, motor inspection, suction troubleshooting, and filter degreasing.",
+      path: "/chimney-repair-service",
+      localPath: "/chimney-repair-in-bhondsi",
+    },
+    {
+      title: "Gas Stove Repair & Service",
+      slug: "stove-repair-service",
+      shortDescription: "Precision gas stove repair, brass burner cleaning, gas leakage checks, valve replacement, and low flame troubleshooting.",
+      path: "/stove-repair-service",
+      localPath: "/stove-repair-in-bhondsi",
+    },
+    {
+      title: "Gas Hob Repair & Service",
+      slug: "hob-repair-service",
+      shortDescription: "Specialized built-in hob servicing, auto-ignition spark troubleshooting, toughened glass care, and burner restoration.",
+      path: "/hob-repair-service",
+      localPath: "/hob-repair-in-bhondsi",
+    },
+    {
+      title: "Mixer Grinder Repair & Service",
+      slug: "mixer-grinder-repair-service",
+      shortDescription: "Comprehensive mixer grinder servicing, motor winding checks, jar coupler replacement, blade sharpening, and carbon brush fixes.",
+      path: "/mixer-grinder-repair-service",
+      localPath: "/mixer-grinder-repair-in-bhondsi",
+    },
+  ],
+};
+
+export const NAV_LINKS = [
+  { name: "Home", path: "/" },
+  { name: "About Us", path: "/about-us" },
+  {
+    name: "Services",
+    path: "/services",
+    submenu: [
+      { name: "Chimney Repair & Service", path: "/chimney-repair-service" },
+      { name: "Gas Stove Repair & Service", path: "/stove-repair-service" },
+      { name: "Gas Hob Repair & Service", path: "/hob-repair-service" },
+      { name: "Mixer Grinder Repair & Service", path: "/mixer-grinder-repair-service" },
+    ],
+  },
+  { name: "FAQ", path: "/faq" },
+  { name: "Contact Us", path: "/contact-us" },
+];
