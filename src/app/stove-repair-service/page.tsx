@@ -21,7 +21,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Gas Stove Repair & Burner Servicing in Bhondsi | Usha Home Appliances",
+  title: "Gas Stove Repair & Burner Servicing in Bhondsi | Varsha Home Appliances",
   description:
     "Reliable gas stove repair, brass burner cleaning, gas leak detection, low flame troubleshooting, and valve knob servicing in Bhondsi, Maruti Kunj, and Sohna.",
   path: "/stove-repair-service",

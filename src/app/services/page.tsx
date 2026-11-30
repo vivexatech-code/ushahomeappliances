@@ -261,7 +261,7 @@ export default function ServicesPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <CallToActionBanner
           title="Need An Appliance Repaired at Your Doorstep?"
-          subtitle="Call Usha Home Appliances now or message our WhatsApp helpline. We assess your issue and schedule an on-site visit."
+          subtitle="Call Varsha Home Appliances now or message our WhatsApp helpline. We assess your issue and schedule an on-site visit."
           bgImage={IMAGES.sections.ctaBanner}
         />
       </div>

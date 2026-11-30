@@ -92,7 +92,7 @@ export default function ChimneyRepairBhondsiPage() {
               Kitchen Chimney Repair in Bhondsi
             </h1>
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal">
-              Based right here in Bhondsi on Maruti Kunj Road, Usha Home Appliances delivers prompt, professional doorstep chimney repair, deep chemical filter cleaning, and blower motor troubleshooting.
+              Based right here in Bhondsi on Maruti Kunj Road, Varsha Home Appliances delivers prompt, professional doorstep chimney repair, deep chemical filter cleaning, and blower motor troubleshooting.
             </p>
 
             <div className="pt-3 flex flex-wrap gap-3">

@@ -1,6 +1,6 @@
 export const BUSINESS_INFO = {
-  name: "Usha Home Appliances",
-  legalName: "Usha Home Appliances",
+  name: "Varsha Home Appliances",
+  legalName: "Varsha Home Appliances",
   tagline: "Professional Kitchen & Home Appliance Repair Services",
   phone: "8859950974",
   phoneFormatted: "+91 88599 50974",
@@ -25,7 +25,7 @@ export const BUSINESS_INFO = {
     sunday: "Sunday: 10:00 AM – 6:00 PM (Direct Call & WhatsApp Enquiries)",
     note: "Service visits and technician schedule confirmed upon inquiry.",
   },
-  domain: "https://ushahomeappliances.com",
+  domain: "https://varshahomeappliances.com",
   serviceAreas: [
     { name: "Bhondsi", path: "/home-appliance-repair-in-bhondsi" },
     { name: "Maruti Kunj", path: "/home-appliance-repair-in-maruti-kunj" },

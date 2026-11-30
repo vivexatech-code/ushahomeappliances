@@ -27,7 +27,7 @@ export function Footer() {
               <div className="relative w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shadow-xs">
                 <Image
                   src="/logo.png"
-                  alt="Usha Home Appliances Logo"
+                  alt="Varsha Home Appliances Logo"
                   width={36}
                   height={36}
                   className="object-contain w-full h-full"
@@ -35,7 +35,7 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="text-lg font-semibold tracking-tight text-white leading-none">
-                  USHA
+                  VARSHA
                 </span>
                 <span className="text-xs text-slate-400 font-medium mt-0.5">
                   Home Appliances

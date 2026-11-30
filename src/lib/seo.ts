@@ -25,7 +25,7 @@ export function generatePageMetadata({
     "Chimney cleaning service Maruti Kunj",
     "Kitchen chimney servicing Sohna",
     "Built-in hob repair Gurgaon",
-    "Usha Home Appliances Bhondsi",
+    "Varsha Home Appliances Bhondsi",
   ];
 
   const mergedKeywords = Array.from(new Set([...keywords, ...defaultKeywords]));

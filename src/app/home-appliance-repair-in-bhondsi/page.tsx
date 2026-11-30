@@ -46,7 +46,7 @@ export default function HomeApplianceRepairBhondsiPage() {
 
   const bhondsiFaqs = [
     {
-      question: "Where is Usha Home Appliances located in Bhondsi?",
+      question: "Where is Varsha Home Appliances located in Bhondsi?",
       answer:
         "Our single registered workshop is located at 46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102. We are situated directly on Maruti Kunj Road for easy accessibility.",
     },
@@ -61,7 +61,7 @@ export default function HomeApplianceRepairBhondsiPage() {
         "Yes, many homeowners in Bhondsi request a combined service—for instance, servicing their kitchen chimney and gas stove in the same visit. Let us know when you call or WhatsApp so our technician comes with all necessary tools.",
     },
     {
-      question: "How do I book an appliance repair with Usha Home Appliances?",
+      question: "How do I book an appliance repair with Varsha Home Appliances?",
       answer:
         "Simply call our direct phone line at 8859950974 or message us on WhatsApp. Describe the appliance symptoms and we will coordinate a visiting slot.",
     },
@@ -136,7 +136,7 @@ export default function HomeApplianceRepairBhondsiPage() {
                 Direct, Neighborly Appliance Service in Bhondsi
               </h2>
               <p>
-                When a daily kitchen appliance breaks down in Bhondsi, dealing with remote customer care centers or impersonal booking platforms can lead to unfulfilled promises and endless waiting. <strong>Usha Home Appliances</strong> was established to give local residents an honest, accessible alternative.
+                When a daily kitchen appliance breaks down in Bhondsi, dealing with remote customer care centers or impersonal booking platforms can lead to unfulfilled promises and endless waiting. <strong>Varsha Home Appliances</strong> was established to give local residents an honest, accessible alternative.
               </p>
               <p>
                 Operating from our dedicated workshop at <strong>46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi</strong>, we are deeply familiar with the homes, water conditions, and appliance requirements in this corridor. When you reach out to us, you connect directly with the technician who handles your repair.

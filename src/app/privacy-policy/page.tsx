@@ -6,11 +6,11 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Privacy Policy | Usha Home Appliances",
+  title: "Privacy Policy | Varsha Home Appliances",
   description:
-    "Privacy Policy for Usha Home Appliances. How we handle customer information gathered through direct telephone calls and WhatsApp inquiries.",
+    "Privacy Policy for Varsha Home Appliances. How we handle customer information gathered through direct telephone calls and WhatsApp inquiries.",
   path: "/privacy-policy",
-  keywords: ["Privacy Policy Usha Home Appliances", "Data protection appliance repair"],
+  keywords: ["Privacy Policy Varsha Home Appliances", "Data protection appliance repair"],
 });
 
 export default function PrivacyPolicyPage() {
@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.aboutHero}
-            alt="Privacy Policy - Usha Home Appliances"
+            alt="Privacy Policy - Varsha Home Appliances"
             fill
             priority
             className="object-cover object-center opacity-30"
@@ -54,13 +54,13 @@ export default function PrivacyPolicyPage() {
               1. Overview & Business Identity
             </h2>
             <p>
-              This Privacy Policy explains how <strong>Usha Home Appliances</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) handles personal information when you visit our website or contact us for home appliance repair services.
+              This Privacy Policy explains how <strong>Varsha Home Appliances</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) handles personal information when you visit our website or contact us for home appliance repair services.
             </p>
             <p className="mt-2">
               Our registered business address is:
             </p>
             <div className="mt-2 p-4 rounded-xl bg-slate-50 border border-slate-200 text-slate-800 text-xs sm:text-sm">
-              <strong>Only One Company: Usha Home Appliances</strong><br />
+              <strong>Only One Company: Varsha Home Appliances</strong><br />
               46, Mayur Kunj, Near CD School,<br />
               Maruti Kunj Road, Bhondsi,<br />
               Haryana – 122102, India.<br />
@@ -137,7 +137,7 @@ export default function PrivacyPolicyPage() {
               If you have any questions regarding this Privacy Policy, please contact us directly:
             </p>
             <p className="mt-2 text-xs sm:text-sm font-medium text-slate-800">
-              Usha Home Appliances<br />
+              Varsha Home Appliances<br />
               46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102<br />
               Phone: +91 8859950974 | WhatsApp: 918859950974
             </p>

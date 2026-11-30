@@ -21,8 +21,8 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS_INFO.domain),
   title: {
-    default: "Usha Home Appliances | Chimney, Stove, Hob & Mixer Grinder Repair in Bhondsi",
-    template: "%s | Usha Home Appliances",
+    default: "Varsha Home Appliances | Chimney, Stove, Hob & Mixer Grinder Repair in Bhondsi",
+    template: "%s | Varsha Home Appliances",
   },
   description:
     "Expert doorstep kitchen and home appliance repair in Bhondsi, Maruti Kunj, Sohna & Gurgaon. Specializing in chimneys, gas stoves, gas hobs, and mixer grinders.",
@@ -34,11 +34,11 @@ export const metadata: Metadata = {
     "Mixer grinder repair in Bhondsi",
     "Home appliance service in Bhondsi",
     "Chimney cleaning service Maruti Kunj",
-    "Usha Home Appliances",
+    "Varsha Home Appliances",
   ],
-  authors: [{ name: "Usha Home Appliances" }],
-  creator: "Usha Home Appliances",
-  publisher: "Usha Home Appliances",
+  authors: [{ name: "Varsha Home Appliances" }],
+  creator: "Varsha Home Appliances",
+  publisher: "Varsha Home Appliances",
   formatDetection: {
     telephone: true,
     address: true,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Usha Home Appliances | Appliance Repair in Bhondsi, Haryana",
+    title: "Varsha Home Appliances | Appliance Repair in Bhondsi, Haryana",
     description:
       "Reliable doorstep repair for chimneys, gas stoves, built-in hobs, and mixer grinders in Bhondsi, Maruti Kunj, Sohna, and Gurgaon.",
     url: BUSINESS_INFO.domain,
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Usha Home Appliances | Appliance Repair in Bhondsi",
+    title: "Varsha Home Appliances | Appliance Repair in Bhondsi",
     description:
       "Professional kitchen appliance repair: Chimneys, Gas Stoves, Hobs, Mixer Grinders. Direct calls & WhatsApp assistance.",
   },

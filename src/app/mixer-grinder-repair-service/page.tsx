@@ -21,7 +21,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Mixer Grinder Repair & Jar Servicing in Bhondsi | Usha Home Appliances",
+  title: "Mixer Grinder Repair & Jar Servicing in Bhondsi | Varsha Home Appliances",
   description:
     "Expert mixer grinder repair in Bhondsi. Motor servicing, carbon brush replacement, jar coupler renewal, blade sharpening, and electrical fault repair.",
   path: "/mixer-grinder-repair-service",

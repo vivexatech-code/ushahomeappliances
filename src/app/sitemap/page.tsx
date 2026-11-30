@@ -14,11 +14,11 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "HTML Sitemap | All Pages - Usha Home Appliances",
+  title: "HTML Sitemap | All Pages - Varsha Home Appliances",
   description:
-    "Complete HTML sitemap of Usha Home Appliances. Access all service categories, local service pages for Bhondsi, Maruti Kunj, Sohna, and Gurgaon, and customer support resources.",
+    "Complete HTML sitemap of Varsha Home Appliances. Access all service categories, local service pages for Bhondsi, Maruti Kunj, Sohna, and Gurgaon, and customer support resources.",
   path: "/sitemap",
-  keywords: ["Sitemap Usha Home Appliances", "Website directory appliance repair"],
+  keywords: ["Sitemap Varsha Home Appliances", "Website directory appliance repair"],
 });
 
 export default function SitemapPage() {
@@ -81,7 +81,7 @@ export default function SitemapPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.aboutHero}
-            alt="Website Index - Usha Home Appliances"
+            alt="Website Index - Varsha Home Appliances"
             fill
             priority
             className="object-cover object-center opacity-30"

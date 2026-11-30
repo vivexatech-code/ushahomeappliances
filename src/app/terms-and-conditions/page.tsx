@@ -6,11 +6,11 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Terms and Conditions | Usha Home Appliances",
+  title: "Terms and Conditions | Varsha Home Appliances",
   description:
-    "Terms and Conditions governing appliance repair and maintenance services provided by Usha Home Appliances in Bhondsi, Haryana.",
+    "Terms and Conditions governing appliance repair and maintenance services provided by Varsha Home Appliances in Bhondsi, Haryana.",
   path: "/terms-and-conditions",
-  keywords: ["Terms and conditions Usha Home Appliances", "Appliance service terms Haryana"],
+  keywords: ["Terms and conditions Varsha Home Appliances", "Appliance service terms Haryana"],
 });
 
 export default function TermsAndConditionsPage() {
@@ -22,7 +22,7 @@ export default function TermsAndConditionsPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.kitchenSafety}
-            alt="Terms and Conditions - Usha Home Appliances"
+            alt="Terms and Conditions - Varsha Home Appliances"
             fill
             priority
             className="object-cover object-center opacity-30"
@@ -54,7 +54,7 @@ export default function TermsAndConditionsPage() {
               1. Scope of Services
             </h2>
             <p>
-              <strong>Usha Home Appliances</strong> operates as an independent home appliance repair and maintenance service provider based at 46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102. Our specialized services are limited to:
+              <strong>Varsha Home Appliances</strong> operates as an independent home appliance repair and maintenance service provider based at 46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102. Our specialized services are limited to:
             </p>
             <ul className="list-disc pl-5 mt-2 space-y-1 text-xs sm:text-sm">
               <li>Kitchen Chimney Repair, Deep Cleaning & Servicing</li>
@@ -131,7 +131,7 @@ export default function TermsAndConditionsPage() {
               For any questions regarding these terms, contact our workshop:
             </p>
             <p className="mt-2 text-xs sm:text-sm font-medium text-slate-800">
-              Only One Company: Usha Home Appliances<br />
+              Only One Company: Varsha Home Appliances<br />
               46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102, India.<br />
               Helpline: 8859950974
             </p>

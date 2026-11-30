@@ -113,12 +113,12 @@ export function Header() {
             href="/"
             onClick={closeMenus}
             className="flex items-center gap-3 group focus:outline-none"
-            aria-label="Usha Home Appliances - Home"
+            aria-label="Varsha Home Appliances - Home"
           >
             <div className="relative w-10 h-10 rounded-lg bg-slate-50 border border-slate-200/80 p-1 flex items-center justify-center shadow-2xs group-hover:border-slate-300 transition-colors">
               <Image
                 src="/logo.png"
-                alt="Usha Home Appliances Logo"
+                alt="Varsha Home Appliances Logo"
                 width={36}
                 height={36}
                 priority
@@ -127,7 +127,7 @@ export function Header() {
             </div>
             <div className="flex flex-col">
               <span className="text-lg sm:text-xl font-semibold tracking-tight text-slate-900 leading-none">
-                USHA
+                VARSHA
               </span>
               <span className="text-xs text-slate-500 font-medium mt-0.5">
                 Home Appliances
@@ -289,12 +289,12 @@ export function Header() {
                   href="/"
                   onClick={closeMenus}
                   className="flex items-center gap-2.5"
-                  aria-label="Usha Home Appliances"
+                  aria-label="Varsha Home Appliances"
                 >
                   <div className="relative w-10 h-10 rounded-lg bg-white border border-slate-200 p-1 flex items-center justify-center shadow-xs">
                     <Image
                       src="/logo.png"
-                      alt="Usha Home Appliances Logo"
+                      alt="Varsha Home Appliances Logo"
                       width={36}
                       height={36}
                       priority
@@ -303,7 +303,7 @@ export function Header() {
                   </div>
                   <div className="flex flex-col">
                     <span className="text-base font-semibold tracking-tight text-slate-900 leading-none">
-                      USHA
+                      VARSHA
                     </span>
                     <span className="text-xs text-slate-500 font-medium mt-0.5">
                       Home Appliances

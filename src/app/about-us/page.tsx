@@ -21,10 +21,10 @@ import { IMAGES } from "@/lib/images";
 export const metadata: Metadata = generatePageMetadata({
   title: "About Us | Professional Appliance Repair Service in Bhondsi",
   description:
-    "Learn about Usha Home Appliances, a dedicated appliance repair center in Bhondsi, Haryana. Specializing in chimneys, gas stoves, built-in hobs, and mixer grinders.",
+    "Learn about Varsha Home Appliances, a dedicated appliance repair center in Bhondsi, Haryana. Specializing in chimneys, gas stoves, built-in hobs, and mixer grinders.",
   path: "/about-us",
   keywords: [
-    "About Usha Home Appliances",
+    "About Varsha Home Appliances",
     "Appliance technician Bhondsi",
     "Home appliance repair service Maruti Kunj",
     "Chimney repair experts Bhondsi",
@@ -68,7 +68,7 @@ export default function AboutUsPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.aboutHero}
-            alt="Usha Home Appliances workshop and kitchen appliance care"
+            alt="Varsha Home Appliances workshop and kitchen appliance care"
             fill
             priority
             className="object-cover object-center opacity-30"
@@ -84,7 +84,7 @@ export default function AboutUsPage() {
               <span>Local appliance specialists • Bhondsi (122102)</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white leading-tight">
-              About Usha Home Appliances
+              About Varsha Home Appliances
             </h1>
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal">
               Serving the households of Bhondsi, Maruti Kunj, Sohna, and southern Gurgaon with practical, reliable, and honest kitchen appliance repairs.
@@ -106,7 +106,7 @@ export default function AboutUsPage() {
                 Modern households rely heavily on kitchen equipment to prepare daily meals safely and comfortably. When an exhaust chimney stops drawing smoke, a gas stove produces weak yellow flames, a built-in hob refuses to ignite, or a mixer grinder motor suddenly trips under load, your routine comes to an immediate halt.
               </p>
               <p>
-                At <strong>Usha Home Appliances</strong>, we established our service center to solve these exact disruptions. Located conveniently on Maruti Kunj Road in Bhondsi, our priority is providing practical, technical assistance without the frustrating delays of centralized call centers or impersonal third-party contractor platforms.
+                At <strong>Varsha Home Appliances</strong>, we established our service center to solve these exact disruptions. Located conveniently on Maruti Kunj Road in Bhondsi, our priority is providing practical, technical assistance without the frustrating delays of centralized call centers or impersonal third-party contractor platforms.
               </p>
               <p>
                 When you call us, you speak with someone who understands appliance mechanics—how grease coats a chimney impeller, why gas burner jets clog from accidental boiling spills, and how motor carbon brushes wear down over years of heavy spice grinding.

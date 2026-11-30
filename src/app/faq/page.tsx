@@ -10,28 +10,28 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Frequently Asked Questions | Appliance Repair FAQs - Usha Home Appliances",
+  title: "Frequently Asked Questions | Appliance Repair FAQs - Varsha Home Appliances",
   description:
-    "Find answers to frequently asked questions about kitchen chimney, gas stove, built-in hob, and mixer grinder repair services by Usha Home Appliances in Bhondsi.",
+    "Find answers to frequently asked questions about kitchen chimney, gas stove, built-in hob, and mixer grinder repair services by Varsha Home Appliances in Bhondsi.",
   path: "/faq",
   keywords: [
     "Appliance repair FAQ Bhondsi",
     "Chimney repair questions",
     "Gas stove service FAQ",
     "Hob repair questions Haryana",
-    "Usha Home Appliances questions",
+    "Varsha Home Appliances questions",
   ],
 });
 
 export default function FAQPage() {
   const allFaqs = [
     {
-      question: "Which home appliances does Usha Home Appliances repair?",
+      question: "Which home appliances does Varsha Home Appliances repair?",
       answer:
         "We specialize in four core kitchen appliances: Kitchen Chimneys (suction motor repairs, baffle filter degreasing, duct cleaning, PCB touch controls), Gas Stoves (brass burner cleaning, gas leak detection, flame tuning, valve knob servicing), Built-in Gas Hobs (electronic auto-ignition spark repair, flame-failure thermocouple checks, multi-ring burner care), and Mixer Grinders (universal motor servicing, coupler replacements, jar bronze bushing renewals, blade sharpening).",
     },
     {
-      question: "Where is Usha Home Appliances located?",
+      question: "Where is Varsha Home Appliances located?",
       answer:
         "Our business operates from a single, verified location: 46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102, India. We do not maintain multiple branches or virtual offices in other towns.",
     },
@@ -95,7 +95,7 @@ export default function FAQPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.aboutHero}
-            alt="Frequently Asked Questions - Usha Home Appliances"
+            alt="Frequently Asked Questions - Varsha Home Appliances"
             fill
             priority
             className="object-cover object-center opacity-30"

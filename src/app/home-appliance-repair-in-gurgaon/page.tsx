@@ -137,7 +137,7 @@ export default function HomeApplianceRepairGurgaonPage() {
                 In Gurgaon’s modern apartments, high-rise condominiums, and independent builder floors, kitchens are equipped with sophisticated modular appliances. High-capacity suction chimneys, glass built-in hobs, and multi-jar food preparation mixers work continuously to support busy family lifestyles.
               </p>
               <p>
-                When a built-in hob sparks uncontrollably due to a boil-over or a kitchen chimney fails to exhaust heavy cooking fumes, waiting for corporate call centers with multi-tiered escalation chains can be deeply frustrating. Usha Home Appliances offers a direct, technician-led solution.
+                When a built-in hob sparks uncontrollably due to a boil-over or a kitchen chimney fails to exhaust heavy cooking fumes, waiting for corporate call centers with multi-tiered escalation chains can be deeply frustrating. Varsha Home Appliances offers a direct, technician-led solution.
               </p>
 
               <div className="p-5 rounded-2xl bg-blue-50/70 border border-blue-200">

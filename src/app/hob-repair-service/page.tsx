@@ -21,7 +21,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Gas Hob Repair & Auto-Ignition Servicing in Bhondsi | Usha Home Appliances",
+  title: "Gas Hob Repair & Auto-Ignition Servicing in Bhondsi | Varsha Home Appliances",
   description:
     "Expert built-in gas hob repair, spark ignition troubleshooting, multi-ring brass burner servicing, and glass hob maintenance in Bhondsi, Maruti Kunj, and Sohna.",
   path: "/hob-repair-service",

@@ -20,7 +20,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 export default function HomePage() {
   const homeFaqs = [
     {
-      question: "Which home appliances do you repair at Usha Home Appliances?",
+      question: "Which home appliances do you repair at Varsha Home Appliances?",
       answer:
         "We specialize in four key kitchen appliances: Kitchen Chimneys (repair, deep cleaning, motor service), Gas Stoves (burner cleaning, gas leak repair, ignition repair), Built-in Gas Hobs (spark repair, burner restoration), and Mixer Grinders (motor repair, jar coupler replacement, blade servicing).",
     },
@@ -83,7 +83,7 @@ export default function HomePage() {
                 </h2>
 
                 <p className="text-sm text-slate-300 leading-relaxed font-normal">
-                  Usha Home Appliances operates from a single workshop at{" "}
+                  Varsha Home Appliances operates from a single workshop at{" "}
                   <strong>46 Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi</strong>.
                   Our technician provides scheduled doorstep visits across the local corridor without third-party lead intermediaries.
                 </p>
@@ -129,7 +129,7 @@ export default function HomePage() {
 
                 <div className="w-full h-52 rounded-lg overflow-hidden border border-slate-700 bg-slate-900 relative">
                   <iframe
-                    title="Usha Home Appliances Location Map"
+                    title="Varsha Home Appliances Location Map"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14050.41926601452!2d77.0602!3d28.3619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d22c9b60b64f9%3A0x6b4ef8d6e9dc1556!2sBhondsi%2C%20Haryana%20122102!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                     className="w-full h-full border-0"
                     loading="lazy"

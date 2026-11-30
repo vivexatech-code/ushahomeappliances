@@ -16,15 +16,15 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Contact Us | Phone & WhatsApp Service Inquiry - Usha Home Appliances",
+  title: "Contact Us | Phone & WhatsApp Service Inquiry - Varsha Home Appliances",
   description:
-    "Get in touch with Usha Home Appliances in Bhondsi, Haryana. Call 8859950974 or message on WhatsApp for chimney, stove, hob, and mixer grinder repair.",
+    "Get in touch with Varsha Home Appliances in Bhondsi, Haryana. Call 8859950974 or message on WhatsApp for chimney, stove, hob, and mixer grinder repair.",
   path: "/contact-us",
   keywords: [
-    "Contact Usha Home Appliances",
+    "Contact Varsha Home Appliances",
     "Appliance repair phone number Bhondsi",
     "Chimney repair WhatsApp contact",
-    "Usha Home Appliances Bhondsi address",
+    "Varsha Home Appliances Bhondsi address",
   ],
 });
 
@@ -38,7 +38,7 @@ export default function ContactUsPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src={IMAGES.sections.aboutHero}
-            alt="Usha Home Appliances workshop contact desk"
+            alt="Varsha Home Appliances workshop contact desk"
             fill
             priority
             className="object-cover object-center opacity-30"
@@ -53,7 +53,7 @@ export default function ContactUsPage() {
               Direct assistance channel
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white leading-tight">
-              Contact Usha Home Appliances
+              Contact Varsha Home Appliances
             </h1>
             <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal">
               We connect with customers directly by phone call and WhatsApp. No lengthy online forms or delayed email responses.
@@ -144,7 +144,7 @@ export default function ContactUsPage() {
 
                   <address className="not-italic bg-white p-4 rounded-lg border border-slate-200 mt-3 space-y-1.5 text-xs sm:text-sm leading-relaxed text-slate-800">
                     <strong className="block text-slate-900 font-semibold">
-                      Only One Company: Usha Home Appliances
+                      Only One Company: Varsha Home Appliances
                     </strong>
                     <span>46, Mayur Kunj, Near CD School,</span>
                     <span className="block">Maruti Kunj Road, Bhondsi,</span>
@@ -215,7 +215,7 @@ export default function ContactUsPage() {
                 {/* Embedded Responsive Google Map */}
                 <div className="w-full h-80 rounded-lg overflow-hidden border border-slate-200 relative bg-slate-200">
                   <iframe
-                    title="Usha Home Appliances Location Map - Bhondsi, Haryana"
+                    title="Varsha Home Appliances Location Map - Bhondsi, Haryana"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14050.41926601452!2d77.0602!3d28.3619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d22c9b60b64f9%3A0x6b4ef8d6e9dc1556!2sBhondsi%2C%20Haryana%20122102!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                     className="w-full h-full border-0"
                     loading="lazy"

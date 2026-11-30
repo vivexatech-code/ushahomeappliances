@@ -36,7 +36,7 @@ export function FloatingCTA() {
         <a
           href={BUSINESS_INFO.telLink}
           className="group flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white px-3.5 py-2.5 rounded-lg border border-slate-700/60 shadow-md transition-colors duration-150 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-slate-400"
-          aria-label={`Call Usha Home Appliances at ${BUSINESS_INFO.phone}`}
+          aria-label={`Call Varsha Home Appliances at ${BUSINESS_INFO.phone}`}
         >
           <Phone className="w-4 h-4 text-blue-400" />
           <div className="flex flex-col text-left">
