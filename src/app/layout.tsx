@@ -43,11 +43,6 @@ export const metadata: Metadata = {
     telephone: true,
     address: true,
   },
-  icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
   alternates: {
     canonical: "/",
   },

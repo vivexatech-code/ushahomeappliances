@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
               46, Mayur Kunj, Near CD School,<br />
               Maruti Kunj Road, Bhondsi,<br />
               Haryana – 122102, India.<br />
-              Contact Phone: 8859950974
+              Contact Phone: 9068548152
             </div>
           </div>
 
@@ -125,7 +125,7 @@ export default function PrivacyPolicyPage() {
               6. Data Retention & Your Rights
             </h2>
             <p>
-              We retain service records (such as invoices and contact logs) only as long as necessary for administrative and service warranty verification. You may contact us at any time via phone at 8859950974 to request the deletion or correction of your contact details from our records.
+              We retain service records (such as invoices and contact logs) only as long as necessary for administrative and service warranty verification. You may contact us at any time via phone at 9068548152 to request the deletion or correction of your contact details from our records.
             </p>
           </div>
 
@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
             <p className="mt-2 text-xs sm:text-sm font-medium text-slate-800">
               Varsha Home Appliances<br />
               46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102<br />
-              Phone: +91 8859950974 | WhatsApp: 918859950974
+              Phone: +91 9068548152 | WhatsApp: 919068548152
             </p>
           </div>
         </div>

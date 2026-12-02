@@ -63,7 +63,7 @@ export default function HomeApplianceRepairBhondsiPage() {
     {
       question: "How do I book an appliance repair with Varsha Home Appliances?",
       answer:
-        "Simply call our direct phone line at 8859950974 or message us on WhatsApp. Describe the appliance symptoms and we will coordinate a visiting slot.",
+        "Simply call our direct phone line at 9068548152 or message us on WhatsApp. Describe the appliance symptoms and we will coordinate a visiting slot.",
     },
   ];
 

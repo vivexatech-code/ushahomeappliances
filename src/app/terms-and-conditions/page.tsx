@@ -69,7 +69,7 @@ export default function TermsAndConditionsPage() {
               2. Service Requests & Doorstep Appointments
             </h2>
             <p>
-              Service appointments are requested via telephone call (+91 8859950974) or WhatsApp. Appointment times are mutually coordinated based on technician routes and customer availability. While we make every practical effort to honor agreed time windows, unforeseen traffic or extended repairs on prior jobs may occasionally impact schedules.
+              Service appointments are requested via telephone call (+91 9068548152) or WhatsApp. Appointment times are mutually coordinated based on technician routes and customer availability. While we make every practical effort to honor agreed time windows, unforeseen traffic or extended repairs on prior jobs may occasionally impact schedules.
             </p>
           </div>
 
@@ -133,7 +133,7 @@ export default function TermsAndConditionsPage() {
             <p className="mt-2 text-xs sm:text-sm font-medium text-slate-800">
               Only One Company: Varsha Home Appliances<br />
               46, Mayur Kunj, Near CD School, Maruti Kunj Road, Bhondsi, Haryana – 122102, India.<br />
-              Helpline: 8859950974
+              Helpline: 9068548152
             </p>
           </div>
         </div>

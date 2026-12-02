@@ -57,7 +57,7 @@ export default function HomeApplianceRepairSohnaPage() {
     {
       question: "How can I book a technician visit in Sohna?",
       answer:
-        "Call us directly at 8859950974 or reach out via WhatsApp. Share your exact address in Sohna, the appliance model, and the issues observed. We will schedule a technician visit at a convenient time slot.",
+        "Call us directly at 9068548152 or reach out via WhatsApp. Share your exact address in Sohna, the appliance model, and the issues observed. We will schedule a technician visit at a convenient time slot.",
     },
   ];
 

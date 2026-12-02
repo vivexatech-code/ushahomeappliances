@@ -18,7 +18,7 @@ import { IMAGES } from "@/lib/images";
 export const metadata: Metadata = generatePageMetadata({
   title: "Contact Us | Phone & WhatsApp Service Inquiry - Varsha Home Appliances",
   description:
-    "Get in touch with Varsha Home Appliances in Bhondsi, Haryana. Call 8859950974 or message on WhatsApp for chimney, stove, hob, and mixer grinder repair.",
+    "Get in touch with Varsha Home Appliances in Bhondsi, Haryana. Call 9068548152 or message on WhatsApp for chimney, stove, hob, and mixer grinder repair.",
   path: "/contact-us",
   keywords: [
     "Contact Varsha Home Appliances",

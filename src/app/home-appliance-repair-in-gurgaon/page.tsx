@@ -62,7 +62,7 @@ export default function HomeApplianceRepairGurgaonPage() {
     {
       question: "How do I schedule an appliance repair in Gurgaon?",
       answer:
-        "Call our direct helpline at 8859950974 or reach us on WhatsApp. Provide your sector/apartment details and describe the problem with your chimney, stove, hob, or mixer to coordinate a visiting slot.",
+        "Call our direct helpline at 9068548152 or reach us on WhatsApp. Provide your sector/apartment details and describe the problem with your chimney, stove, hob, or mixer to coordinate a visiting slot.",
     },
   ];
 

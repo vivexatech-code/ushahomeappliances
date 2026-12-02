@@ -180,7 +180,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-[#25D366] hover:text-emerald-300 font-semibold text-xs"
                 >
-                  WhatsApp: +91 88599 50974
+                  WhatsApp: {BUSINESS_INFO.phoneFormatted}
                 </a>
               </div>
 

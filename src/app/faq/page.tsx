@@ -43,7 +43,7 @@ export default function FAQPage() {
     {
       question: "How can I request a service visit or contact your team?",
       answer:
-        "You can call our direct helpline at 8859950974 or click our WhatsApp link (https://wa.me/918859950974). We do not require you to fill out lengthy website forms—you speak directly with our team.",
+        "You can call our direct helpline at 9068548152 or click our WhatsApp link (https://wa.me/919068548152). We do not require you to fill out lengthy website forms—you speak directly with our team.",
     },
     {
       question: "What are your business inquiry hours?",

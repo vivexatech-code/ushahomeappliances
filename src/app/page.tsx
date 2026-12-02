@@ -37,7 +37,7 @@ export default function HomePage() {
     {
       question: "How do I request an appliance repair or inspection?",
       answer:
-        "Simply call our direct phone line at 8859950974 or click our WhatsApp link to message us. Let us know the appliance type, brand, and problem symptoms, and we will schedule an inspection.",
+        "Simply call our direct phone line at 9068548152 or click our WhatsApp link to message us. Let us know the appliance type, brand, and problem symptoms, and we will schedule an inspection.",
     },
     {
       question: "Do you carry spare parts for chimneys and gas stoves?",

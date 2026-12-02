@@ -52,7 +52,7 @@ export default function HomeApplianceRepairMarutiKunjPage() {
     {
       question: "How do I request a doorstep repair visit in Maruti Kunj?",
       answer:
-        "Just call us at 8859950974 or message our WhatsApp number. Let us know your street, block, or landmark in Maruti Kunj and describe the problem with your chimney, stove, hob, or mixer.",
+        "Just call us at 9068548152 or message our WhatsApp number. Let us know your street, block, or landmark in Maruti Kunj and describe the problem with your chimney, stove, hob, or mixer.",
     },
     {
       question: "What appliances do you repair for Maruti Kunj households?",
